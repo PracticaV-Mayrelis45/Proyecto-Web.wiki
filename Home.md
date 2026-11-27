@@ -1,0 +1,1 @@
+Este repositorio contiene el sitio web responsive de 3 páginas desarrollado con HTML5 y CSS puro.
